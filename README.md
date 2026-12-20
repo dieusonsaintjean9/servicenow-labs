@@ -1,5 +1,5 @@
 # ServiceNow Help Desk Labs
-This repository showcases hands-on ServiceNow labs completed using a Personal Developer Instance (PDI). The goal of this project aim to build practical, job-ready IT support skills and gain experience with ServiceNow in preparation for entry-level IT Support and Help Desk positions.
+This repository showcases hands-on ServiceNow labs completed using a Personal Developer Instance (PDI). The goal of this project is to build practical, job-ready IT support skills and gain experience with ServiceNow in preparation for entry-level IT Support and Help Desk positions.
 The labs cover essential IT Service Management (ITSM) tasks commonly performed in an enterprise IT environment. These include managing incidents, creating users and support groups, handling service requests, working with Service Level Agreements (SLAs), and managing knowledge resources. Each lab is based on realistic help desk situations to develop practical experience with common IT support workflows.
 
 ## Platform Details
