@@ -17,3 +17,16 @@ The first step is to create assignment groups that represent different IT suppor
 4. Save the group.
 5. Repeat the process for each support group required for the lab.
 
+Group 1
+
+```text
+Name: Service Desk Tier 1
+Description: Frontline IT support team
+```
+Group 2
+```text
+Name: Messaging / Email Support
+Description: Tier 2 team responsible for email systems
+```
+These groups simulate Tier 1 and Tier 2 ownership during the incident lifecycle.
+
