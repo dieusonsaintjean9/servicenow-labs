@@ -19,17 +19,16 @@ The first step is to create assignment groups that represent different IT suppor
 
 Group 1
 
-```text
+```
 Name: Service Desk Tier 1
 Description: Frontline IT support team
 ```
 Group 2
-```text
+```
 Name: Messaging / Email Support
 Description: Tier 2 team responsible for email systems
-```
-These groups simulate Tier 1 and Tier 2 ownership during the incident lifecycle.
 
+```
 These groups simulate Tier 1 and Tier 2 ownership during the incident lifecycle.
 ![Service Desk Tier 1](Service%20Desk%20Tier%201.png)
 
