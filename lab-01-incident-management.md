@@ -30,3 +30,9 @@ Description: Tier 2 team responsible for email systems
 ```
 These groups simulate Tier 1 and Tier 2 ownership during the incident lifecycle.
 
+These groups simulate Tier 1 and Tier 2 ownership during the incident lifecycle.
+![Service Desk Tier 1](Service%20Desk%20Tier%201.png)
+
+### Group 2: Messaging / Email Support
+
+
