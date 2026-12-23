@@ -41,7 +41,6 @@ Create a test user who will report an IT issue. This user will represent a regul
 Navigate to User Administration → Users → New.
 
 Enter the following information:
-
 ![Create a Test End User](02-create-test-end-user.png)
 
 ```text
