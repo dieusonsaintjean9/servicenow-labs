@@ -111,7 +111,7 @@ Observe how ServiceNow automatically recalculates the priority based on the upda
 
 Save the changes.
 
-photo
+![Escalate the Incident](./05-escalate-incident-tier-2.png)
 
 
 # Phase 6 – Resolve and Close the Incident
