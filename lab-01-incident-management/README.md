@@ -136,6 +136,9 @@ After the incident has been resolved, update its state to Closed and save again.
 
 This completes the incident management lifecycle, from the initial report to final closure.
 
+
+![Resolve and Close the Incident](./resolve-and-close-incident.png)
+
 # Key Takeaways
 
 In this lab, I learned how to use ServiceNow to create and manage IT support tickets. I practiced creating users, assigning incidents to support teams, adding work notes, and moving tickets from Tier 1 to Tier 2 support.
