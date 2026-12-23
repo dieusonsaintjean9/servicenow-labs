@@ -42,7 +42,7 @@ Navigate to User Administration → Users → New.
 
 Enter the following information:
 
-![Create a Test End User](02-create-test-end-user.png)
+![Create a Test End User](./02-create-test-end-user.png)
 
 ```text
 Name: Darian Gonzalez
