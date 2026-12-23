@@ -89,7 +89,7 @@ Save the incident.
 
 This step demonstrates how a Tier 1 support team takes ownership of an incident and begins troubleshooting the reported problem.
 
-photo
+![Assign and Work the Incident](./04-assign-and-work-incident.png)
 
 # Phase 5 – Escalate the Incident (Tier 2)
 If the issue requires additional technical support, the Tier 1 team can escalate it to a specialized team.
