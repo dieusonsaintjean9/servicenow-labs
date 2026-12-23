@@ -9,7 +9,7 @@ The lab covers creating support groups, submitting an incident ticket, managing 
 - Instance Type: Personal Developer Instance (PDI)
 - Role Simulated: Tier 1 IT Support / Help Desk Analyst
 # Phase 1 – Create Assignment Groups
-The first step is to create assignment groups that represent different IT support teams within an organization. These groups help organize incidents and ensure that issues are assigned to the appropriate support team.
+First, create assignment groups that represent different IT support teams within an organization. These groups help organize incidents and ensure that issues are assigned to the appropriate support team.
 ### Steps
 1. Navigate to User Administration → Groups.
 2. Click New.
@@ -109,6 +109,34 @@ Observe how ServiceNow automatically recalculates the priority based on the upda
 Save the changes.
 
 photo
+
+
+# Phase 6 – Resolve and Close the Incident
+
+In the final phase, simulate the Tier 2 team's resolution of the email issue.
+
+Update the incident with the following details:
+
+
+### Group 1
+
+```text
+State: Resolved 
+Resolution Code: Solved (Permanent Fix or Workaround)
+Resolution note: Restarted email services and restored user access.
+
+```
+
+Save the changes.
+
+After the incident has been resolved, update its state to Closed and save again.
+
+This completes the incident management lifecycle, from the initial report to final closure.
+
+# Key Takeaways
+
+In this lab, I learned how to use ServiceNow to create and manage IT support tickets. I practiced creating users, assigning incidents to support teams, adding work notes, and moving tickets from Tier 1 to Tier 2 support.
+I also learned how incident priority is based on impact and urgency. This lab helped me understand how help desk teams track issues and collaborate to resolve problems.
 
 
 
