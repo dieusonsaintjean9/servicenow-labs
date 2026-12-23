@@ -68,7 +68,8 @@ Urgency: 2 - Medium
 ```
 Save the changes.
 
-photo
+![Create an Incident](./03-create-incident.png)
+
 # Phase 4 - Assign and Work the Incident (Tier1)
 In this phase, simulate how a Tier 1 help desk analyst receives and investigates an incident.
 
