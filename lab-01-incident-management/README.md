@@ -49,7 +49,7 @@ Email: darian.gonzalez@testcorp.com
 Password: Set a simple test password
 Roles: None
 ```
-![Create a Test End User](./02-create-test-end-user.png)
+![Create a Test End User](./create-test-end-user.png)
 
 
 # Phase 3 – Create an Incident
@@ -68,7 +68,7 @@ Urgency: 2 - Medium
 ```
 Save the changes.
 
-![Create an Incident](./03-create-incident.png)
+![Create an Incident](./create-incident.png)
 
 # Phase 4 - Assign and Work the Incident (Tier1)
 In this phase, simulate how a Tier 1 help desk analyst receives and investigates an incident.
