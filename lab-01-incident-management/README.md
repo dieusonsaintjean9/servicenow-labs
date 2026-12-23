@@ -42,8 +42,6 @@ Navigate to User Administration → Users → New.
 
 Enter the following information:
 
-![Create a Test End User](./02-create-test-end-user.png)
-
 ```text
 Name: Darian Gonzalez
 User ID: darian. gonzalez
@@ -51,6 +49,8 @@ Email: darian.gonzalez@testcorp.com
 Password: Set a simple test password
 Roles: None
 ```
+![Create a Test End User](./02-create-test-end-user.png)
+
 
 # Phase 3 – Create an Incident
 Next, simulate a real help desk request by creating an incident for the test user.
